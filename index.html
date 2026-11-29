@@ -14,8 +14,51 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c9a227'%3E%3Cpath d='M12 2c1 0 9.5 5.1 9.5 11.7 0 4.1-4.4 7.3-9.5 7.3S2.5 17.8 2.5 13.7C2.5 7.1 11 2 12 2z'/%3E%3C/svg%3E" />
   </head>
-  <body>
-    <div id="root"></div>
+  <body style="background-color:#0d1b2a;margin:0;">
+    <div id="root">
+      <div id="initial-loader" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0d1b2a;color:#ffffff;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;">
+        <img src="/images/run-logo-intro.png" alt="Redeemer's University" style="width:76px;height:76px;object-fit:contain;margin-bottom:20px;" />
+        <div style="font-size:20px;font-weight:700;color:#c9a227;letter-spacing:0.04em;margin-bottom:8px;">Redeemer's University</div>
+        <div id="initial-loader-status" style="font-size:13px;color:rgba(255,255,255,0.72);letter-spacing:0.12em;text-transform:uppercase;">Loading experience...</div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function showBootFailure(message) {
+          if (window.__RUN_APP_MOUNTED__) return;
+          var statusEl = document.getElementById('initial-loader-status');
+          var loaderEl = document.getElementById('initial-loader');
+          if (!loaderEl) return;
+          if (statusEl) {
+            statusEl.textContent = message || 'The page took too long or failed to load.';
+            statusEl.style.textTransform = 'none';
+            statusEl.style.letterSpacing = 'normal';
+            statusEl.style.maxWidth = '420px';
+          }
+          if (!document.getElementById('initial-reload-btn')) {
+            var btn = document.createElement('button');
+            btn.id = 'initial-reload-btn';
+            btn.type = 'button';
+            btn.textContent = 'Reload Site';
+            btn.style.cssText = 'margin-top:20px;padding:12px 28px;background:#c9a227;color:#ffffff;border:none;border-radius:8px;font-weight:600;cursor:pointer;font-size:14px;';
+            btn.onclick = function () { window.location.reload(); };
+            loaderEl.appendChild(btn);
+          }
+        }
+        window.addEventListener('error', function (e) {
+          if (e && e.message) showBootFailure('Error loading site: ' + e.message);
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          var reason = e && e.reason ? (e.reason.message || String(e.reason)) : 'Unexpected module load error.';
+          showBootFailure('Error loading site: ' + reason);
+        });
+        window.setTimeout(function () {
+          if (!window.__RUN_APP_MOUNTED__) {
+            showBootFailure('Still loading resources. If this persists, click below to refresh.');
+          }
+        }, 12000);
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

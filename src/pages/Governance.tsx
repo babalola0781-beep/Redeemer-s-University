@@ -7,8 +7,15 @@ const fadeUpItem = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: 'easeOut' as const } }
 };
 
+interface PrincipalOfficer {
+  name: string;
+  position: string;
+  image: string;
+  bio: string;
+}
+
 export function Governance() {
-  const [selectedOfficer, setSelectedOfficer] = useState<any>(null);
+  const [selectedOfficer, setSelectedOfficer] = useState<PrincipalOfficer | null>(null);
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end start'] });
   const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '30%']);
@@ -232,7 +239,7 @@ export function Governance() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
                 onClick={() => officer.bio && setSelectedOfficer(officer)}
                 className={`group bg-[#f8fafc] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 ${officer.bio ? 'cursor-pointer' : ''}`}
@@ -359,7 +366,7 @@ export function Governance() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <div className="flex items-center gap-4">
@@ -382,7 +389,7 @@ export function Governance() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <div className="flex items-center gap-4">
@@ -442,7 +449,7 @@ export function Governance() {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-2xl mx-auto space-y-6"
           >
             <GraduationCap className="w-16 h-16 text-[#c9a227] mx-auto mb-4" />

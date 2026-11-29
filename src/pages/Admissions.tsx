@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef, useState } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { FileText, CreditCard, Award, ArrowRight, ChevronDown, Users, GraduationCap, Repeat, Globe } from 'lucide-react';
@@ -234,7 +235,7 @@ export function Admissions() {
       </section>
 
       {/* Fees */}
-      <section id="fees" className="section-padding bg-[#f8fafc]">
+      <section id="fees" className="section-padding bg-[#f8fafc] scroll-mt-24">
         <div className="container-custom">
           <div className="text-center mb-16">
             <span className="section-label">Investment</span>
@@ -245,7 +246,7 @@ export function Admissions() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto"
           >
             <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
@@ -262,7 +263,7 @@ export function Admissions() {
                     initial={{ opacity: 0, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ delay: index * 0.05 }}
-                    viewport={{ once: true }}
+                    viewport={{ once: true, amount: 0.05 }}
                     className="p-6 flex items-center justify-between hover:bg-gray-50 transition-colors"
                   >
                     <div>
@@ -284,7 +285,7 @@ export function Admissions() {
       </section>
 
       {/* Scholarships */}
-      <section id="scholarships" className="section-padding bg-white">
+      <section id="scholarships" className="section-padding bg-white scroll-mt-24">
         <div className="container-custom">
           <div className="text-center mb-16">
             <span className="section-label">Financial Aid</span>
@@ -296,7 +297,7 @@ export function Admissions() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 gap-6"
           >
             {scholarships.map((scholarship, index) => (
@@ -340,7 +341,7 @@ export function Admissions() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
               >
                 <button
@@ -383,7 +384,7 @@ export function Admissions() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
           >
             <Users className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">
@@ -392,9 +393,9 @@ export function Admissions() {
             <p className="text-white/80 max-w-2xl mx-auto mb-8">
               Our admissions team is ready to assist you with any questions you may have.
             </p>
-            <a href="/contact" className="btn-secondary">
+            <Link to="/contact" className="btn-secondary">
               Contact Admissions
-            </a>
+            </Link>
           </motion.div>
         </div>
       </section>

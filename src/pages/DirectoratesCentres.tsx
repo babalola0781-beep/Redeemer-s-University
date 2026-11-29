@@ -1,4 +1,5 @@
-import { useRef } from 'react';
+import { useRef, type ElementType, type ReactNode } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { 
   BookOpen, 
@@ -22,10 +23,18 @@ const fadeUpItem = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: 'easeOut' as const } }
 };
 
-const Section = ({ title, subtitle, icon: Icon, children, dark = false }: any) => (
+interface SectionProps {
+  title: string;
+  subtitle: string;
+  icon: ElementType;
+  children: ReactNode;
+  dark?: boolean;
+}
+
+const Section = ({ title, subtitle, icon: Icon, children, dark = false }: SectionProps) => (
   <section className={`section-padding ${dark ? 'bg-[#1a365d] text-white' : 'bg-white'}`}>
     <div className="container-custom">
-      <div className="flex flex-col items-center text-center mb-16">
+      <div className="flex flex-col items-center text-center mb-12">
         <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-6 shadow-xl ${dark ? 'bg-[#c9a227] text-white' : 'bg-[#1a365d] text-white'}`}>
           <Icon className="w-8 h-8" />
         </div>
@@ -41,9 +50,19 @@ const Section = ({ title, subtitle, icon: Icon, children, dark = false }: any) =
 );
 
 export function DirectoratesCentres() {
+  const navigate = useNavigate();
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end start'] });
   const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '30%']);
+
+  const handleCardNavigation = (href: string | null) => {
+    if (!href) return;
+    if (href.startsWith('http')) {
+      window.open(href, '_blank', 'noopener,noreferrer');
+    } else {
+      navigate(href);
+    }
+  };
 
   const directorates = [
     { name: 'Directorate of Academic Planning and Quality Assurance (DAPQA)', icon: BookOpen },
@@ -52,6 +71,7 @@ export function DirectoratesCentres() {
     { name: 'Directorate of Educational Services and Training (DEST)', icon: GraduationCap },
     { name: 'Directorate of General Studies Programmes (DGSP)', icon: Settings },
     { name: 'Directorate of Internal Audit', icon: ShieldCheck },
+    { name: 'Directorate of International Relations and Protocol (DIRP)', icon: Globe },
     { name: 'Directorate of Research, Innovation and Partnerships (DRIPs)', icon: Lightbulb },
     { name: 'Directorate of Strategic Communications and Development (DSCD)', icon: MessageSquare },
     { name: 'Directorate of Students’ Services and Support (DSSS)', icon: LifeBuoy },
@@ -148,6 +168,9 @@ export function DirectoratesCentres() {
               if (isDEST) return '/dest';
               if (isDGSP) return '/dgsp';
               if (item.name.includes('Internal Audit')) return '/internal-audit';
+              if (item.name.includes('International Relations and Protocol')) return '/dirp';
+              if (item.name.includes('Chaplaincy and Counselling')) return '/campus-ministry';
+              if (item.name.includes('Research, Innovation and Partnerships')) return '/global-research-collaborations';
               if (item.name.includes('Strategic Communications')) return 'https://dsc.run.edu.ng';
               return null;
             };
@@ -160,9 +183,9 @@ export function DirectoratesCentres() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
-                onClick={() => href && (window.location.href = href)}
+                onClick={() => handleCardNavigation(href)}
                 className={`group p-8 bg-[#f8fafc] rounded-3xl border border-gray-100 hover:bg-[#1a365d] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 ${href ? 'cursor-pointer' : ''}`}
               >
                 <div className="w-12 h-12 rounded-xl bg-white flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 transition-transform duration-500">
@@ -191,9 +214,9 @@ export function DirectoratesCentres() {
               variants={fadeUpItem}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ delay: idx * 0.1 }}
-              onClick={() => item.href && (window.location.href = item.href)}
+              onClick={() => handleCardNavigation(item.href)}
               className={`group glass-dark p-10 rounded-[2.5rem] border border-white/10 flex flex-col items-center text-center transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 ${item.href ? 'cursor-pointer hover:border-[#c9a227]/50' : ''}`}
             >
               <div className="w-20 h-20 rounded-full bg-white/10 flex items-center justify-center mb-8">
@@ -220,9 +243,9 @@ export function DirectoratesCentres() {
               variants={fadeUpItem}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ delay: idx * 0.1 }}
-              onClick={() => item.href && (window.location.href = item.href)}
+              onClick={() => handleCardNavigation(item.href)}
               className={`flex gap-8 p-10 bg-white rounded-[2.5rem] shadow-xl shadow-gray-100 border border-gray-50 hover:shadow-2xl transition-all duration-500 group ${item.href ? 'cursor-pointer hover:-translate-y-2' : ''}`}
             >
               <div className="shrink-0 w-16 h-16 rounded-2xl bg-[#f8fafc] flex items-center justify-center group-hover:bg-[#c9a227] transition-colors duration-500">
@@ -249,7 +272,7 @@ export function DirectoratesCentres() {
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="mb-8"
             >
               <div className="w-24 h-24 rounded-full bg-[#1a365d] flex items-center justify-center shadow-2xl">

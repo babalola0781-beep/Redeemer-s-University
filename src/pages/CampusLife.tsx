@@ -122,7 +122,7 @@ export function CampusLife() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 gap-8"
           >
             {facilities.map((facility, index) => (
@@ -168,7 +168,7 @@ export function CampusLife() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Community</span>
               <h2 className="text-section font-serif mt-3 mb-6">Student Life at RUN</h2>
@@ -182,7 +182,7 @@ export function CampusLife() {
                 variants={staggerContainer}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="grid grid-cols-2 gap-4 mb-8"
               >
                 {[
@@ -203,7 +203,7 @@ export function CampusLife() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative group"
             >
               <img
@@ -232,7 +232,7 @@ export function CampusLife() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-3 gap-6"
           >
             {clubs.map((club, index) => (
@@ -259,7 +259,7 @@ export function CampusLife() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
           >
             <Home className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">
@@ -268,9 +268,9 @@ export function CampusLife() {
             <p className="text-white/80 max-w-2xl mx-auto mb-8">
               Schedule a campus tour and see why Redeemer's University is the perfect place for your education.
             </p>
-            <a href="/contact" className="btn-secondary">
+            <Link to="/contact" className="btn-secondary">
               Book a Tour
-            </a>
+            </Link>
           </motion.div>
         </div>
       </section>

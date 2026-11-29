@@ -106,7 +106,7 @@ export function CGHDS() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Our Foundation</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Established in Excellence</h2>
@@ -127,7 +127,7 @@ export function CGHDS() {
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="p-8 bg-[#f8fafc] rounded-3xl border border-gray-100 shadow-sm"
               >
                 <Target className="w-10 h-10 text-[#c9a227] mb-6" />
@@ -137,7 +137,7 @@ export function CGHDS() {
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: 0.1 }}
                 className="p-8 bg-[#1a365d] text-white rounded-3xl border border-white/5 shadow-xl"
               >
@@ -166,7 +166,7 @@ export function CGHDS() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.1 }}
                 className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-lg hover:shadow-2xl transition-all duration-500 group"
               >
@@ -200,7 +200,7 @@ export function CGHDS() {
                 key={idx}
                 initial={{ opacity: 0, x: idx % 2 === 0 ? -20 : 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="flex items-start gap-4 p-6 bg-[#f8fafc] rounded-2xl border border-gray-100 hover:border-[#c9a227]/30 transition-colors"
               >
                 <CheckCircle2 className="w-6 h-6 text-[#c9a227] shrink-0 mt-1" />
@@ -226,7 +226,7 @@ export function CGHDS() {
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className={`relative pl-10 md:pl-0 md:w-1/2 ${idx % 2 === 0 ? 'md:pr-16 md:text-right md:ml-0' : 'md:pl-16 md:ml-auto'}`}
               >
                 <div className={`absolute top-0 w-8 h-8 rounded-full bg-[#c9a227] border-4 border-[#1a365d] shadow-xl z-20 ${idx % 2 === 0 ? 'left-[-17px] md:right-[-17px] md:left-auto' : 'left-[-17px]'}`} />

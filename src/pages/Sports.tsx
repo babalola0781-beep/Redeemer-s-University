@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Target, Trophy, Medal, Star, Users, ArrowRight, Dumbbell } from 'lucide-react';
@@ -36,7 +37,7 @@ export function Sports() {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
-            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }}>
               <span className="section-label">Athletics</span>
               <h2 className="text-3xl font-serif font-bold text-[#1a365d] mt-3 mb-4">Championing Excellence</h2>
               <div className="decorative-line-left mb-6" />
@@ -50,7 +51,7 @@ export function Sports() {
               </motion.div>
             </motion.div>
 
-            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="grid grid-cols-2 gap-4 h-[600px]">
+            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }} className="grid grid-cols-2 gap-4 h-[600px]">
               <div className="space-y-4">
                 <div className="h-1/2 rounded-2xl overflow-hidden shadow-md group">
                   <img src="/images/Sports-at-RUN-1.jpg" alt="RUN Sports" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
@@ -81,7 +82,7 @@ export function Sports() {
             <p className="text-gray-600 max-w-2xl mx-auto mt-6">Various sporting competitions are organised to foster teamwork, health, and a dynamic student spirit.</p>
           </div>
 
-          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true }} className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { title: "Vice-Chancellor's Cup", icon: Trophy },
               { title: "League of Champions", icon: Target },
@@ -106,11 +107,11 @@ export function Sports() {
 
       <section className="py-20 cta-gradient">
         <div className="container-custom text-center">
-          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.05 }}>
             <Dumbbell className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">Join the Sporting Spirit</h2>
             <p className="text-white/80 max-w-2xl mx-auto mb-8">Be part of a vibrant athletic community and represent Redeemer's University on the national stage.</p>
-            <a href="/admissions" className="btn-secondary">Apply Now <ArrowRight className="w-5 h-5" /></a>
+            <Link to="/admissions" className="btn-secondary">Apply Now <ArrowRight className="w-5 h-5" /></Link>
           </motion.div>
         </div>
       </section>

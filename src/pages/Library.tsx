@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { BookOpen, MonitorPlay, Search, Globe, Library as LibIcon, ArrowRight } from 'lucide-react';
 
@@ -35,7 +36,7 @@ export function Library() {
 
       <section className="py-10 bg-[#1a365d]">
         <div className="container-custom">
-          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true }} className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[{ v: '35,000+', l: 'Books' }, { v: '300+', l: 'Periodical Titles' }, { v: '30', l: 'Computer Stations' }, { v: '6+', l: 'Online Databases' }].map((s, i) => (
               <motion.div key={i} variants={fadeUp} className="text-center">
                 <div className="text-3xl md:text-4xl font-serif font-bold text-[#c9a227] mb-1">{s.v}</div>
@@ -49,7 +50,7 @@ export function Library() {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }}>
               <span className="section-label">Overview</span>
               <h2 className="text-3xl font-serif font-bold text-[#1a365d] mt-3 mb-2">Welcome to TTL</h2>
               <div className="decorative-line-left mb-6" />
@@ -59,7 +60,7 @@ export function Library() {
                 <p>Membership is open to all registered students and staff with current ID Cards.</p>
               </div>
             </motion.div>
-            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative rounded-2xl overflow-hidden shadow-2xl h-[500px] group">
+            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }} className="relative rounded-2xl overflow-hidden shadow-2xl h-[500px] group">
               <img src="/images/Redeemers-university-libary.jpg" alt="Library" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             </motion.div>
           </div>
@@ -73,7 +74,7 @@ export function Library() {
             <h2 className="text-section font-serif mt-3 mb-4">Our Collections & Services</h2>
             <div className="decorative-line mx-auto" />
           </div>
-          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true }} className="grid md:grid-cols-2 gap-8">
+          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="grid md:grid-cols-2 gap-8">
             <motion.div variants={fadeUp} whileHover={{ y: -6 }} className="bg-white p-8 rounded-2xl shadow-md border border-gray-100 hover:border-[#c9a227]/30 transition-all">
               <BookOpen className="w-10 h-10 text-[#c9a227] mb-6" />
               <h3 className="text-xl font-bold font-serif mb-4 text-[#1a365d]">Extensive Collections</h3>
@@ -101,7 +102,7 @@ export function Library() {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }}>
               <div className="flex items-center gap-4 mb-4">
                 <MonitorPlay className="w-10 h-10 text-[#c9a227]" />
                 <div>
@@ -114,13 +115,13 @@ export function Library() {
               <div className="bg-[#f8fafc] p-6 rounded-xl border border-gray-100">
                 <h4 className="font-bold text-gray-900 mb-4 flex items-center gap-2"><Globe className="w-5 h-5 text-[#1a365d]" /> Accessible Databases</h4>
                 <div className="grid sm:grid-cols-2 gap-4">
-                  {[{ n: 'RESEARCH4LIFE', h: 'https://login.research4life.org/' }, { n: 'EBSCOHOST', h: 'http://search.ebscohost.com' }, { n: 'LAW PAVILION', h: 'http://www.lawpavilionplus.com/' }, { n: 'JSTOR', h: 'http://www.jstor.org' }, { n: 'Science Direct', h: '#' }, { n: 'LEGAL PEDIA', h: 'http://resources.legalpediaresources.com/' }].map((db, i) => (
-                    <a key={i} href={db.h} target={db.h !== '#' ? '_blank' : undefined} rel="noreferrer" className="text-[#1a365d] hover:text-[#c9a227] text-sm font-medium transition-colors">{db.n}</a>
+                  {[{ n: 'RESEARCH4LIFE', h: 'https://login.research4life.org/' }, { n: 'EBSCOHOST', h: 'https://search.ebscohost.com' }, { n: 'LAW PAVILION', h: 'https://www.lawpavilionplus.com/' }, { n: 'JSTOR', h: 'https://www.jstor.org' }, { n: 'Science Direct', h: 'https://www.sciencedirect.com/' }, { n: 'LEGAL PEDIA', h: 'https://resources.legalpediaresources.com/' }].map((db, i) => (
+                    <a key={i} href={db.h} target="_blank" rel="noopener noreferrer" className="text-[#1a365d] hover:text-[#c9a227] text-sm font-medium transition-colors">{db.n}</a>
                   ))}
                 </div>
               </div>
             </motion.div>
-            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }}>
               <h3 className="text-2xl font-serif font-bold text-[#1a365d] mb-4 flex items-center gap-3"><Search className="w-6 h-6 text-[#c9a227]" /> Loan Rights</h3>
               <p className="text-gray-600 mb-6">TTL lends borrowable materials according to user categories via the OPAC system.</p>
               <div className="overflow-x-auto rounded-xl shadow-md border border-gray-200">
@@ -141,11 +142,11 @@ export function Library() {
 
       <section className="py-20 cta-gradient">
         <div className="container-custom text-center">
-          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.05 }}>
             <BookOpen className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">Explore Our Academic Resources</h2>
             <p className="text-white/80 max-w-2xl mx-auto mb-8">Visit the Tekena Tamuno Library and discover a world of knowledge at your fingertips.</p>
-            <a href="/admissions" className="btn-secondary">Join Redeemer's University <ArrowRight className="w-5 h-5" /></a>
+            <Link to="/admissions" className="btn-secondary">Join Redeemer&apos;s University <ArrowRight className="w-5 h-5" /></Link>
           </motion.div>
         </div>
       </section>

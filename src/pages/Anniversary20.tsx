@@ -113,7 +113,7 @@ export function Anniversary20() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative"
             >
               <div className="aspect-[4/3] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-[#f8fafc]">
@@ -133,7 +133,7 @@ export function Anniversary20() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">The Anniversary Theme</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">
@@ -171,7 +171,7 @@ export function Anniversary20() {
                 key={idx}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.1 }}
                 className="relative grid md:grid-cols-[150px_1fr] gap-8"
               >
@@ -213,7 +213,7 @@ export function Anniversary20() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="p-12 rounded-[3rem] bg-[#1a365d] text-white relative overflow-hidden"
           >
             <div className="absolute top-0 left-0 w-32 h-32 bg-[#c9a227]/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { 
@@ -137,7 +138,7 @@ export function DEST() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Our Mission</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Brief History & Mandate</h2>
@@ -157,7 +158,7 @@ export function DEST() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] p-10 rounded-[2.5rem] border border-gray-100 shadow-xl"
             >
               <Info className="w-12 h-12 text-[#c9a227] mb-6" />
@@ -192,7 +193,7 @@ export function DEST() {
               variants={fadeUpItem}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-lg group hover:shadow-2xl transition-all duration-500"
             >
               <div className="w-14 h-14 rounded-2xl bg-[#1a365d] flex items-center justify-center mb-8 group-hover:bg-[#c9a227] transition-all duration-500">
@@ -212,7 +213,7 @@ export function DEST() {
               variants={fadeUpItem}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#1a365d] p-10 rounded-[2.5rem] text-white group hover:shadow-2xl transition-all duration-500"
             >
               <div className="w-14 h-14 rounded-2xl bg-[#c9a227] flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 text-white">
@@ -270,7 +271,7 @@ export function DEST() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <div>
@@ -299,7 +300,7 @@ export function DEST() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#1a365d] rounded-[2.5rem] p-10 text-white relative overflow-hidden"
             >
               <LayoutGrid className="absolute -top-10 -right-10 w-40 h-40 text-white/5" />
@@ -334,7 +335,7 @@ export function DEST() {
                   variants={fadeUpItem}
                   initial="hidden"
                   whileInView="visible"
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.05 }}
                   transition={{ delay: idx * 0.05 }}
                   className="p-6 bg-[#f8fafc] rounded-2xl border border-gray-100 flex items-center gap-4 hover:bg-[#1a365d] hover:text-white transition-all duration-300 group"
                 >
@@ -347,7 +348,7 @@ export function DEST() {
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#c9a227] p-10 rounded-[2.5rem] text-white flex flex-col justify-center"
             >
               <h4 className="text-xl font-serif font-bold mb-6">Part-Time Requirements</h4>
@@ -417,7 +418,7 @@ export function DEST() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto"
           >
             <Briefcase className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
@@ -428,9 +429,9 @@ export function DEST() {
               Whether you are preparing for entry-level university exams or seeking professional certification, 
               DEST provides the guidance and academic rigour to ensure your success.
             </p>
-            <a href="/admissions" className="btn-secondary">
+            <Link to="/admissions" className="btn-secondary">
               Apply to DEST Today <ArrowRight className="w-5 h-5" />
-            </a>
+            </Link>
           </motion.div>
         </div>
         

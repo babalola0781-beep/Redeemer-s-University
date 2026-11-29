@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Home, ShieldCheck, Users, Zap, Droplets, Bed, ArrowRight } from 'lucide-react';
@@ -66,7 +67,7 @@ export function Accommodation() {
             <motion.div
                initial={{ opacity: 0, x: -30 }}
                whileInView={{ opacity: 1, x: 0 }}
-               viewport={{ once: true }}
+               viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Living Experience</span>
               <h2 className="text-3xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Unrivaled Living Experience</h2>
@@ -91,7 +92,7 @@ export function Accommodation() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative rounded-2xl overflow-hidden shadow-2xl h-[600px] group"
             >
               <img 
@@ -119,7 +120,7 @@ export function Accommodation() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {features.map((feature, idx) => (
@@ -148,7 +149,7 @@ export function Accommodation() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
           >
             <Home className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">
@@ -157,10 +158,10 @@ export function Accommodation() {
             <p className="text-white/80 max-w-2xl mx-auto mb-8 text-lg">
               Explore a vibrant community designed to foster academic excellence and personal growth.
             </p>
-            <a href="/admissions" className="btn-secondary">
+            <Link to="/admissions" className="btn-secondary">
               Apply Now
               <ArrowRight className="w-5 h-5" />
-            </a>
+            </Link>
           </motion.div>
         </div>
       </section>

@@ -84,7 +84,7 @@ export function AwardsRankings() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
                 className="group p-8 bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all duration-300"
               >
@@ -123,7 +123,7 @@ export function AwardsRankings() {
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm text-center"
               >
                 <div className="w-12 h-12 rounded-2xl bg-[#1a365d]/5 flex items-center justify-center mx-auto mb-4">
@@ -144,7 +144,7 @@ export function AwardsRankings() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Excellence in Research</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">A World-Class Research Institution</h2>
@@ -171,7 +171,7 @@ export function AwardsRankings() {
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative"
             >
               <div className="aspect-[4/3] rounded-[3rem] overflow-hidden shadow-2xl border-8 border-[#f8fafc]">

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { 
@@ -110,7 +111,7 @@ export function RUNCEDS() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Our Journey</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Established in 2013</h2>
@@ -130,7 +131,7 @@ export function RUNCEDS() {
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.05 }}
                   className="p-8 bg-[#f8fafc] rounded-3xl border border-gray-100 shadow-sm"
                 >
                   <Rocket className="w-10 h-10 text-[#c9a227] mb-6" />
@@ -140,7 +141,7 @@ export function RUNCEDS() {
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.05 }}
                   transition={{ delay: 0.1 }}
                   className="p-8 bg-[#1a365d] text-white rounded-3xl border border-white/5 shadow-xl"
                 >
@@ -188,19 +189,19 @@ export function RUNCEDS() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-[#1a365d] text-lg mb-4 flex items-center gap-2">
                 <ShieldCheck className="text-[#c9a227]" /> 23 Active Vocations
               </h4>
               <p className="text-gray-600">Currently deploying diverse skill acquisition programmes despite teething challenges.</p>
             </motion.div>
-            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true }} transition={{ delay: 0.1 }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} transition={{ delay: 0.1 }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-[#1a365d] text-lg mb-4 flex items-center gap-2">
                 <ShieldCheck className="text-[#c9a227]" /> Town & Gown
               </h4>
               <p className="text-gray-600">Bridging the gap between academic theory and real-world industrial practice.</p>
             </motion.div>
-            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true }} transition={{ delay: 0.2 }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+            <motion.div variants={fadeUpItem} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} transition={{ delay: 0.2 }} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
               <h4 className="font-bold text-[#1a365d] text-lg mb-4 flex items-center gap-2">
                 <ShieldCheck className="text-[#c9a227]" /> BSc Entrepreneurship
               </h4>
@@ -229,7 +230,7 @@ export function RUNCEDS() {
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
                 className="bg-white/5 p-8 rounded-[2rem] border border-white/10 hover:bg-white/10 transition-all group"
               >
@@ -259,9 +260,9 @@ export function RUNCEDS() {
               </p>
               
               <div className="flex flex-wrap justify-center gap-6">
-                <a href="/contact" className="px-10 py-5 bg-[#1a365d] text-white rounded-2xl font-bold hover:bg-[#c9a227] hover:shadow-2xl transition-all duration-500 flex items-center gap-3">
+                <Link to="/contact" className="px-10 py-5 bg-[#1a365d] text-white rounded-2xl font-bold hover:bg-[#c9a227] hover:shadow-2xl transition-all duration-500 flex items-center gap-3">
                   Inquire About Vocations <ArrowRight className="w-5 h-5" />
-                </a>
+                </Link>
               </div>
 
               <div className="mt-16 flex items-center justify-center gap-2 text-gray-400 text-sm">

@@ -71,7 +71,7 @@ export function FoundationJUPEB() {
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <motion.div variants={fadeUpItem}>
@@ -97,7 +97,7 @@ export function FoundationJUPEB() {
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <motion.div variants={fadeUpItem}>
@@ -131,7 +131,7 @@ export function FoundationJUPEB() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-4xl mx-auto space-y-12"
           >
             <motion.div variants={fadeUpItem} className="text-center">
@@ -189,7 +189,7 @@ export function FoundationJUPEB() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"
           >
             {courses.map((course, idx) => (

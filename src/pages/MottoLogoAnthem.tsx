@@ -59,7 +59,7 @@ export function MottoLogoAnthem() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-6"
             >
               <span className="section-label">The Motto</span>
@@ -83,7 +83,7 @@ export function MottoLogoAnthem() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="space-y-8"
             >
               <div>
@@ -110,7 +110,7 @@ export function MottoLogoAnthem() {
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative"
             >
               <div className="bg-white p-12 rounded-[2rem] shadow-2xl relative z-10 flex items-center justify-center">
@@ -137,7 +137,7 @@ export function MottoLogoAnthem() {
                   variants={fadeUpItem}
                   initial="hidden"
                   whileInView="visible"
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.05 }}
                   transition={{ delay: idx * 0.1 }}
                   className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow"
                 >
@@ -172,7 +172,7 @@ export function MottoLogoAnthem() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] p-10 rounded-3xl border border-gray-100"
             >
               <h4 className="text-[#c9a227] font-bold uppercase tracking-widest text-xs mb-6">Stanza I</h4>
@@ -192,7 +192,7 @@ export function MottoLogoAnthem() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ delay: 0.1 }}
               className="bg-[#f8fafc] p-10 rounded-3xl border border-gray-100"
             >
@@ -218,7 +218,7 @@ export function MottoLogoAnthem() {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-2xl mx-auto space-y-8"
           >
             <div className="flex justify-center gap-4">

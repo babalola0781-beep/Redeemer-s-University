@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { 
@@ -94,7 +95,7 @@ export function DAPQA() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative"
             >
               <div className="absolute -top-12 -left-12 w-48 h-48 bg-[#c9a227]/10 rounded-full blur-3xl" />
@@ -118,7 +119,7 @@ export function DAPQA() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] p-8 md:p-12 rounded-[2.5rem] border border-gray-100 shadow-xl relative overflow-hidden"
             >
               <History className="absolute -bottom-10 -right-10 w-40 h-40 text-[#1a365d]/5" />
@@ -170,7 +171,7 @@ export function DAPQA() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
                 className="group bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
               >
@@ -209,7 +210,7 @@ export function DAPQA() {
                 key={idx}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.1 }}
                 className="flex gap-6 group"
               >
@@ -231,7 +232,7 @@ export function DAPQA() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto"
           >
             <Target className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
@@ -242,9 +243,9 @@ export function DAPQA() {
               Through strategic monitoring and rigorous quality assurance, DAPQA remains committed 
               to maintaining Redeemer’s University as a premier destination for learning.
             </p>
-            <a href="/admissions" className="btn-secondary">
+            <Link to="/admissions" className="btn-secondary">
               Explore Our Standards <ArrowRight className="w-5 h-5" />
-            </a>
+            </Link>
           </motion.div>
         </div>
         

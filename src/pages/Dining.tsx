@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Utensils, Coffee, Pizza, Croissant, ChefHat, ArrowRight, Clock, Truck } from 'lucide-react';
@@ -44,7 +45,7 @@ export function Dining() {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }}>
               <span className="section-label">Options</span>
               <h2 className="text-3xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Cafeteria Options</h2>
               <div className="decorative-line-left mb-6" />
@@ -57,7 +58,7 @@ export function Dining() {
                 <h3 className="text-xl font-bold font-serif mb-4 flex items-center gap-2 text-[#1a365d]">
                   <ChefHat className="w-6 h-6 text-[#c9a227]" /> Our Cafeterias
                 </h3>
-                <motion.ul variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true }} className="grid grid-cols-2 gap-y-4 gap-x-2">
+                <motion.ul variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="grid grid-cols-2 gap-y-4 gap-x-2">
                   {cafeterias.map((cafe, idx) => (
                     <motion.li key={idx} variants={fadeUp} className="flex items-center gap-3 group">
                       <div className="w-8 h-8 rounded-full bg-[#1a365d]/10 flex items-center justify-center shrink-0 group-hover:bg-[#c9a227] transition-colors duration-300">
@@ -70,7 +71,7 @@ export function Dining() {
               </div>
             </motion.div>
 
-            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative rounded-2xl overflow-hidden shadow-2xl h-[600px] group">
+            <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.05 }} className="relative rounded-2xl overflow-hidden shadow-2xl h-[600px] group">
               <img src="/images/Feeding-options-at-RUN.jpg" alt="Dining Facilities" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#1a365d]/50 to-transparent mix-blend-multiply" />
             </motion.div>
@@ -86,7 +87,7 @@ export function Dining() {
             <h2 className="text-section font-serif mt-3 mb-4">Dining Highlights</h2>
             <div className="decorative-line" />
           </div>
-          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true }} className="grid md:grid-cols-3 gap-6">
+          <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.05 }} className="grid md:grid-cols-3 gap-6">
             {[
               { icon: Utensils, title: 'Local & Continental', desc: 'A diverse menu featuring traditional Nigerian cuisine and international dishes.' },
               { icon: Clock, title: 'Flexible Plans', desc: 'Choose between pay-as-you-eat or semester subscription packages.' },
@@ -106,11 +107,11 @@ export function Dining() {
 
       <section className="py-20 cta-gradient">
         <div className="container-custom text-center">
-          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.05 }}>
             <Utensils className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">Taste the RUN Experience</h2>
             <p className="text-white/80 max-w-2xl mx-auto mb-8">Enjoy nutritious, diverse meals that fuel both your body and mind throughout your academic journey.</p>
-            <a href="/admissions" className="btn-secondary">Apply Now <ArrowRight className="w-5 h-5" /></a>
+            <Link to="/admissions" className="btn-secondary">Apply Now <ArrowRight className="w-5 h-5" /></Link>
           </motion.div>
         </div>
       </section>

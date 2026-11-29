@@ -67,14 +67,14 @@ export function About() {
       </section>
 
       {/* Vision & Mission */}
-      <section id="vision" className="section-padding bg-white">
+      <section id="vision" className="section-padding bg-white scroll-mt-24">
         <div className="container-custom">
           <div className="grid md:grid-cols-2 gap-12">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] rounded-2xl p-8 hover:shadow-lg transition-shadow duration-300"
             >
               <div className="w-14 h-14 rounded-full bg-[#1a365d] flex items-center justify-center mb-6">
@@ -92,7 +92,7 @@ export function About() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] rounded-2xl p-8 hover:shadow-lg transition-shadow duration-300"
             >
               <div className="w-14 h-14 rounded-full bg-[#c9a227] flex items-center justify-center mb-6">
@@ -109,7 +109,7 @@ export function About() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="text-center mt-12"
           >
             <Link 
@@ -124,7 +124,7 @@ export function About() {
       </section>
 
       {/* History Timeline */}
-      <section id="history" className="section-padding bg-[#f8fafc]">
+      <section id="history" className="section-padding bg-[#f8fafc] scroll-mt-24">
         <div className="container-custom">
           <div className="text-center mb-16">
             <span className="section-label">Our Journey</span>
@@ -139,7 +139,7 @@ export function About() {
                 initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="timeline-item"
               >
                 <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
@@ -153,7 +153,7 @@ export function About() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="text-center mt-12"
           >
             <Link 
@@ -187,7 +187,7 @@ export function About() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-3 gap-8"
           >
             {[
@@ -216,7 +216,7 @@ export function About() {
       </section>
 
       {/* Awards */}
-      <section id="awards" className="section-padding cta-gradient">
+      <section id="awards" className="section-padding cta-gradient scroll-mt-24">
         <div className="container-custom">
           <div className="text-center mb-16">
             <span className="section-label">Recognition</span>
@@ -235,7 +235,7 @@ export function About() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {awards.map((award, index) => (

@@ -151,7 +151,7 @@ export function StudentLeadership() {
             <motion.div
                initial={{ opacity: 0, x: -30 }}
                whileInView={{ opacity: 1, x: 0 }}
-               viewport={{ once: true }}
+               viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Our Story</span>
               <h2 className="text-3xl font-serif font-bold text-[#1a365d] mt-3 mb-6">History of RUNSA</h2>
@@ -171,7 +171,7 @@ export function StudentLeadership() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative rounded-2xl overflow-hidden shadow-2xl h-[500px] group"
             >
               <img src="/images/SIDE-VIEW-OF-SAPETRO-LECTURE-THEATRE-1.jpg" alt="University Campus" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -200,7 +200,7 @@ export function StudentLeadership() {
                 variants={staggerContainer}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="flex flex-wrap justify-center gap-8"
               >
                 {levelGroup.members.map((member, mIdx) => (
@@ -251,7 +251,7 @@ export function StudentLeadership() {
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto cta-gradient rounded-3xl p-12 text-white relative overflow-hidden"
           >
             <div className="relative z-10">

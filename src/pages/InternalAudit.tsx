@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { 
@@ -100,7 +101,7 @@ export function InternalAudit() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative"
             >
               <span className="section-label">Our Legacy</span>
@@ -122,7 +123,7 @@ export function InternalAudit() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="bg-[#f8fafc] p-10 rounded-[2.5rem] border border-gray-100 shadow-xl relative overflow-hidden"
             >
               <ShieldCheck className="absolute -bottom-10 -right-10 w-48 h-48 text-[#1a365d]/5" />
@@ -160,7 +161,7 @@ export function InternalAudit() {
                 variants={fadeUpItem}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ delay: idx * 0.05 }}
                 className="group bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
               >
@@ -183,7 +184,7 @@ export function InternalAudit() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Operational Reach</span>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a365d] mt-3 mb-6">Internal Audit Coverage</h2>
@@ -208,7 +209,7 @@ export function InternalAudit() {
                   key={idx}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.05 }}
                   transition={{ delay: idx * 0.05 }}
                   className="p-6 bg-[#f8fafc] rounded-2xl border border-gray-100 flex items-center gap-4 hover:shadow-md transition-all group"
                 >
@@ -265,7 +266,7 @@ export function InternalAudit() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto"
           >
             <ShieldCheck className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
@@ -276,9 +277,9 @@ export function InternalAudit() {
               Our continuous auditing and risk management strategies are designed to safeguard 
               the university's mission and ensure every resource is utilized effectively.
             </p>
-            <a href="/admissions" className="btn-secondary">
+            <Link to="/admissions" className="btn-secondary">
               Learn More About Governance <ArrowRight className="w-5 h-5" />
-            </a>
+            </Link>
           </motion.div>
         </div>
         

@@ -104,7 +104,7 @@ export function Contact() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 -mt-20 relative z-10"
           >
             {contactInfo.map((info, index) => (
@@ -135,7 +135,7 @@ export function Contact() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Send Message</span>
               <h2 className="text-2xl font-serif font-semibold mt-3 mb-6">Get in Touch</h2>
@@ -239,7 +239,7 @@ export function Contact() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Location</span>
               <h2 className="text-2xl font-serif font-semibold mt-3 mb-6">Find Us</h2>
@@ -273,7 +273,7 @@ export function Contact() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-3 gap-6"
           >
             {[

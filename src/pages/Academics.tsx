@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { BookOpen, FlaskConical, Calculator, Scale, Building2, Settings, Heart, Users, GraduationCap, Clock, ChevronRight, Cpu, Mail, Phone, Info, Globe } from 'lucide-react';
 
@@ -110,7 +110,22 @@ const tabLabels: Record<string, string> = {
 };
 
 export function Academics() {
-  const [activeTab, setActiveTab] = useState<'undergraduate' | 'postgraduate' | 'parttime'>('undergraduate');
+  const location = useLocation();
+  const hashTab = location.hash.replace('#', '');
+  const hashSelectedTab: 'undergraduate' | 'postgraduate' | 'parttime' | null =
+    hashTab === 'undergraduate' || hashTab === 'postgraduate' || hashTab === 'parttime'
+      ? hashTab
+      : null;
+  const [manualSelection, setManualSelection] = useState<{
+    hash: string;
+    tab: 'undergraduate' | 'postgraduate' | 'parttime';
+  } | null>(null);
+  const activeTab: 'undergraduate' | 'postgraduate' | 'parttime' =
+    manualSelection && manualSelection.hash === location.hash
+      ? manualSelection.tab
+      : hashSelectedTab ?? 'undergraduate';
+  const setActiveTab = (tab: 'undergraduate' | 'postgraduate' | 'parttime') =>
+    setManualSelection({ hash: location.hash, tab });
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end start'] });
   const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '30%']);
@@ -148,7 +163,7 @@ export function Academics() {
       </section>
 
       {/* Faculties */}
-      <section className="section-padding bg-white">
+      <section id="faculties" className="section-padding bg-white scroll-mt-24">
         <div className="container-custom">
           <div className="text-center mb-16">
             <span className="section-label">Our Faculties</span>
@@ -160,7 +175,7 @@ export function Academics() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
           >
             {faculties.map((faculty, index) => (
@@ -173,7 +188,7 @@ export function Academics() {
                 initial="hidden"
                 whileInView="visible"
                 whileHover={{ y: -8 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.05 }}
                 className="group relative block h-full bg-[#f8fafc] rounded-3xl p-8 text-center transition-all duration-500 hover:bg-[#1a365d] hover:shadow-2xl overflow-hidden min-h-[320px] flex flex-col items-center justify-center border border-gray-100 shadow-sm"
               >
                 {/* Top-right "Visit Site" Badge */}
@@ -210,7 +225,9 @@ export function Academics() {
       </section>
 
       {/* Programs */}
-      <section id="undergraduate" className="section-padding bg-[#f8fafc]">
+      <section id="undergraduate" className="section-padding bg-[#f8fafc] scroll-mt-24 relative">
+        <span id="postgraduate" className="absolute -top-24 left-0" aria-hidden="true" />
+        <span id="parttime" className="absolute -top-24 left-0" aria-hidden="true" />
         <div className="container-custom">
           <div className="text-center mb-12">
             <span className="section-label">Programmes</span>
@@ -267,7 +284,7 @@ export function Academics() {
                       key={fIdx}
                       initial={{ opacity: 0, y: 20 }}
                       whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
+                      viewport={{ once: true, amount: 0.05 }}
                       transition={{ delay: fIdx * 0.1 }}
                       className="space-y-8"
                     >
@@ -430,7 +447,7 @@ export function Academics() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
             >
               <span className="section-label">Research</span>
               <h2 className="text-section font-serif mt-3 mb-6">Research at RUN</h2>
@@ -462,7 +479,7 @@ export function Academics() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               className="relative group"
             >
               <img
@@ -482,7 +499,7 @@ export function Academics() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
           >
             <GraduationCap className="w-16 h-16 text-[#c9a227] mx-auto mb-6" />
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-6">

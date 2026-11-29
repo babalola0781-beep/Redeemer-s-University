@@ -53,7 +53,7 @@ export function OurHistory() {
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ duration: 0.6 }}
             >
               <span className="section-label">The Foundation</span>
@@ -76,7 +76,7 @@ export function OurHistory() {
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ duration: 0.6 }}
               className="relative group"
             >
@@ -107,7 +107,7 @@ export function OurHistory() {
              <motion.div
                initial={{ opacity: 0, scale: 0.95 }}
                whileInView={{ opacity: 1, scale: 1 }}
-               viewport={{ once: true }}
+               viewport={{ once: true, amount: 0.05 }}
                transition={{ duration: 0.6 }}
                className="grid grid-cols-2 gap-4 h-[600px]"
              >
@@ -132,7 +132,7 @@ export function OurHistory() {
              <motion.div
                initial={{ opacity: 0, x: 30 }}
                whileInView={{ opacity: 1, x: 0 }}
-               viewport={{ once: true }}
+               viewport={{ once: true, amount: 0.05 }}
                transition={{ duration: 0.6 }}
                className="space-y-8"
              >
@@ -180,7 +180,7 @@ export function OurHistory() {
              <motion.div
                initial={{ opacity: 0, y: 30 }}
                whileInView={{ opacity: 1, y: 0 }}
-               viewport={{ once: true }}
+               viewport={{ once: true, amount: 0.05 }}
                className="text-center mb-16"
              >
                 <span className="section-label">Our Philosophy</span>
@@ -214,7 +214,7 @@ export function OurHistory() {
                     variants={fadeUpItem}
                     initial="hidden"
                     whileInView="visible"
-                    viewport={{ once: true }}
+                    viewport={{ once: true, amount: 0.05 }}
                     transition={{ delay: idx * 0.1 }}
                     className="bg-[#f8fafc] p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition-all duration-300 group"
                   >
@@ -236,7 +236,7 @@ export function OurHistory() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.05 }}
             className="max-w-3xl mx-auto"
           >
             <h2 className="text-3xl md:text-5xl font-serif font-bold mb-8 italic">
