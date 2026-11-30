@@ -1,1 +1,5 @@
 node_modules
+dist
+.playwright-cli
+lint_output.txt
+.DS_Store

@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 
 interface IntroScreenProps {
@@ -5,21 +6,40 @@ interface IntroScreenProps {
 }
 
 export function IntroScreen({ onComplete }: IntroScreenProps) {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {
+        // Autoplay fallback handled silently by poster image
+      });
+    }
+  }, []);
+
   return (
     <div className="relative min-h-screen w-full bg-[#0d1b2a] flex flex-col items-center justify-center overflow-hidden">
-      {/* Campus Background Image */}
-      <motion.img
-        src="/images/SIDE-VIEW-OF-SAPETRO-LECTURE-THEATRE-1.jpg"
-        alt="Redeemer's University Campus"
-        initial={{ scale: 1.08, opacity: 0.35 }}
-        animate={{ scale: 1, opacity: 0.45 }}
-        transition={{ duration: 1.4, ease: 'easeOut' }}
-        className="absolute inset-0 w-full h-full object-cover"
-      />
+      {/* Background Video */}
+      <video
+        ref={videoRef}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        poster="/images/SIDE-VIEW-OF-SAPETRO-LECTURE-THEATRE-1.jpg"
+        aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover opacity-55"
+      >
+        <source src="/videos/run-intro.mp4" type="video/mp4" />
+      </video>
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-[#0d1b2a]/60" />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b2a]/95 via-[#0d1b2a]/35 to-[#0d1b2a]/50" />
+      <div className="absolute inset-0 bg-[#0d1b2a]/45" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b2a]/90 via-[#0d1b2a]/30 to-[#0d1b2a]/50" />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center px-6 w-full">
