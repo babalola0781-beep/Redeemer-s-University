@@ -67,18 +67,45 @@ test('gallery album filtering works across categories and captions', () => {
   assert.equal(acegid.length, 2);
 });
 
-test('complete self-hosted gallery exposes all 42 albums and 1,046 local photos with zero external URLs', () => {
+test('complete self-hosted gallery exposes all 42 albums with 1-to-1 verified local files on disk and zero external URLs', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+
   assert.equal(galleryAlbums.length, 42);
   const allPhotos = flattenGalleryPhotos(galleryAlbums);
-  assert.equal(allPhotos.length, 1046);
-  assert.ok(
-    galleryAlbums.every(
-      (album) =>
-        album.photoCount === album.photos.length &&
-        album.coverImage.startsWith('/images/insiderun/gallery-full/') &&
-        album.photos.every((photo) => photo.src.startsWith('/images/insiderun/gallery-full/'))
-    )
-  );
+  assert.ok(allPhotos.length >= 450, `Expected at least 450 curated photos, got ${allPhotos.length}`);
+
+  const referencedPaths = new Set<string>();
+  for (const album of galleryAlbums) {
+    assert.ok(album.photos.length >= 1, `Album ${album.id} should not be empty`);
+    assert.equal(album.photoCount, album.photos.length);
+    assert.ok(album.coverImage.startsWith('/images/insiderun/gallery-full/'));
+    const coverDiskPath = path.resolve('public', album.coverImage.slice(1));
+    assert.ok(fs.existsSync(coverDiskPath), `Missing cover on disk: ${album.coverImage}`);
+
+    for (const photo of album.photos) {
+      assert.ok(photo.src.startsWith('/images/insiderun/gallery-full/'));
+      const diskPath = path.resolve('public', photo.src.slice(1));
+      assert.ok(fs.existsSync(diskPath), `Missing photo on disk: ${photo.src}`);
+      assert.ok(fs.statSync(diskPath).size > 1024, `Photo file too small/corrupt: ${photo.src}`);
+      referencedPaths.add(diskPath);
+    }
+  }
+
+  // Ensure zero orphan files exist in public/images/insiderun/gallery-full/
+  const galleryRoot = path.resolve('public/images/insiderun/gallery-full');
+  let diskFileCount = 0;
+  for (const dir of fs.readdirSync(galleryRoot)) {
+    const fullDir = path.join(galleryRoot, dir);
+    if (!fs.statSync(fullDir).isDirectory()) continue;
+    for (const f of fs.readdirSync(fullDir)) {
+      const fullPath = path.join(fullDir, f);
+      diskFileCount++;
+      assert.ok(referencedPaths.has(fullPath), `Orphan file not in gallery manifest: ${fullPath}`);
+    }
+  }
+  assert.equal(diskFileCount, referencedPaths.size);
+
   const vc = getGalleryAlbumById(galleryAlbums, 'vc-inauguration');
   assert.ok(vc);
   assert.equal(vc.photos.length, 6);

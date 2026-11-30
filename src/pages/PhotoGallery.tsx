@@ -171,9 +171,16 @@ export function PhotoGallery() {
       <section ref={heroRef} className="relative min-h-[65vh] flex items-center bg-[#1a365d] overflow-hidden">
         <motion.div className="absolute inset-0" style={{ y: bgY }}>
           <img
-            src={selectedAlbum ? selectedAlbum.coverImage : '/images/insiderun/gallery-full/convocation-day/001.jpg'}
+            src={selectedAlbum ? selectedAlbum.coverImage : '/images/exh1-scaled.jpg'}
             alt={selectedAlbum ? selectedAlbum.title : "Redeemer's University Photo Gallery"}
             referrerPolicy="no-referrer"
+            onError={(e) => {
+              const target = e.currentTarget;
+              if (!target.dataset.fallbackApplied) {
+                target.dataset.fallbackApplied = 'true';
+                target.src = '/images/exh1-scaled.jpg';
+              }
+            }}
             className="w-full h-[130%] object-cover"
           />
           <div className="absolute inset-0 bg-[#1a365d]/80 mix-blend-multiply" />
