@@ -25,37 +25,37 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "VC Inauguration",
     "photoCount": 6,
     "category": "Leadership",
-    "coverImage": "/images/insiderun/gallery-full/vc-inauguration/001.jpg",
+    "coverImage": "/images/gallery-albums/vc-inauguration/001.jpg",
     "caption": "Inauguration of the 4th Substantive Vice-Chancellor of Redeemer's University.",
     "photos": [
       {
         "id": "vc-inauguration-1",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/001.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/001.jpg",
         "alt": "VC Inauguration photo 1"
       },
       {
         "id": "vc-inauguration-2",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/002.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/002.jpg",
         "alt": "VC Inauguration photo 2"
       },
       {
         "id": "vc-inauguration-3",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/003.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/003.jpg",
         "alt": "VC Inauguration photo 3"
       },
       {
         "id": "vc-inauguration-4",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/004.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/004.jpg",
         "alt": "VC Inauguration photo 4"
       },
       {
         "id": "vc-inauguration-5",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/005.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/005.jpg",
         "alt": "VC Inauguration photo 5"
       },
       {
         "id": "vc-inauguration-6",
-        "src": "/images/insiderun/gallery-full/vc-inauguration/006.jpg",
+        "src": "/images/gallery-albums/vc-inauguration/006.jpg",
         "alt": "VC Inauguration photo 6"
       }
     ]
@@ -65,47 +65,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Meeting with the Visitor",
     "photoCount": 8,
     "category": "Leadership",
-    "coverImage": "/images/insiderun/gallery-full/meeting-with-the-visitor/001.jpg",
+    "coverImage": "/images/gallery-albums/meeting-with-the-visitor/001.jpg",
     "caption": "University leadership and community gathering with the Visitor, Pastor E.A. Adeboye.",
     "photos": [
       {
         "id": "meeting-with-the-visitor-1",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/001.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/001.jpg",
         "alt": "Meeting with the Visitor photo 1"
       },
       {
         "id": "meeting-with-the-visitor-2",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/002.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/002.jpg",
         "alt": "Meeting with the Visitor photo 2"
       },
       {
         "id": "meeting-with-the-visitor-3",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/003.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/003.jpg",
         "alt": "Meeting with the Visitor photo 3"
       },
       {
         "id": "meeting-with-the-visitor-4",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/004.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/004.jpg",
         "alt": "Meeting with the Visitor photo 4"
       },
       {
         "id": "meeting-with-the-visitor-5",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/005.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/005.jpg",
         "alt": "Meeting with the Visitor photo 5"
       },
       {
         "id": "meeting-with-the-visitor-6",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/006.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/006.jpg",
         "alt": "Meeting with the Visitor photo 6"
       },
       {
         "id": "meeting-with-the-visitor-7",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/007.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/007.jpg",
         "alt": "Meeting with the Visitor photo 7"
       },
       {
         "id": "meeting-with-the-visitor-8",
-        "src": "/images/insiderun/gallery-full/meeting-with-the-visitor/008.jpg",
+        "src": "/images/gallery-albums/meeting-with-the-visitor/008.jpg",
         "alt": "Meeting with the Visitor photo 8"
       }
     ]
@@ -115,47 +115,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Convocation Lecture",
     "photoCount": 8,
     "category": "Convocation",
-    "coverImage": "/images/insiderun/gallery-full/convocation-lecture/001.jpg",
+    "coverImage": "/images/gallery-albums/convocation-lecture/001.jpg",
     "caption": "Distinguished scholars and guests gathered for the annual Convocation Lecture.",
     "photos": [
       {
         "id": "convocation-lecture-1",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/001.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/001.jpg",
         "alt": "Convocation Lecture photo 1"
       },
       {
         "id": "convocation-lecture-2",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/002.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/002.jpg",
         "alt": "Convocation Lecture photo 2"
       },
       {
         "id": "convocation-lecture-3",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/003.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/003.jpg",
         "alt": "Convocation Lecture photo 3"
       },
       {
         "id": "convocation-lecture-4",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/004.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/004.jpg",
         "alt": "Convocation Lecture photo 4"
       },
       {
         "id": "convocation-lecture-5",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/005.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/005.jpg",
         "alt": "Convocation Lecture photo 5"
       },
       {
         "id": "convocation-lecture-6",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/006.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/006.jpg",
         "alt": "Convocation Lecture photo 6"
       },
       {
         "id": "convocation-lecture-7",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/007.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/007.jpg",
         "alt": "Convocation Lecture photo 7"
       },
       {
         "id": "convocation-lecture-8",
-        "src": "/images/insiderun/gallery-full/convocation-lecture/008.jpg",
+        "src": "/images/gallery-albums/convocation-lecture/008.jpg",
         "alt": "Convocation Lecture photo 8"
       }
     ]
@@ -505,42 +505,42 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Convocation Sports",
     "photoCount": 8,
     "category": "Convocation",
-    "coverImage": "/images/insiderun/gallery-full/convocation-sports/001.jpg",
+    "coverImage": "/images/gallery-albums/convocation-sports/001.jpg",
     "caption": "Friendly athletic competitions and team spirit across campus arenas.",
     "photos": [
       {
         "id": "convocation-sports-1",
-        "src": "/images/insiderun/gallery-full/convocation-sports/001.jpg",
+        "src": "/images/gallery-albums/convocation-sports/001.jpg",
         "alt": "Convocation Sports photo 1"
       },
       {
         "id": "convocation-sports-2",
-        "src": "/images/insiderun/gallery-full/convocation-sports/002.jpg",
+        "src": "/images/gallery-albums/convocation-sports/002.jpg",
         "alt": "Convocation Sports photo 2"
       },
       {
         "id": "convocation-sports-3",
-        "src": "/images/insiderun/gallery-full/convocation-sports/003.jpg",
+        "src": "/images/gallery-albums/convocation-sports/003.jpg",
         "alt": "Convocation Sports photo 3"
       },
       {
         "id": "convocation-sports-4",
-        "src": "/images/insiderun/gallery-full/convocation-sports/004.jpg",
+        "src": "/images/gallery-albums/convocation-sports/004.jpg",
         "alt": "Convocation Sports photo 4"
       },
       {
         "id": "convocation-sports-5",
-        "src": "/images/insiderun/gallery-full/convocation-sports/005.jpg",
+        "src": "/images/gallery-albums/convocation-sports/005.jpg",
         "alt": "Convocation Sports photo 5"
       },
       {
         "id": "convocation-sports-6",
-        "src": "/images/insiderun/gallery-full/convocation-sports/006.jpg",
+        "src": "/images/gallery-albums/convocation-sports/006.jpg",
         "alt": "Convocation Sports photo 6"
       },
       {
         "id": "convocation-sports-7",
-        "src": "/images/insiderun/gallery-full/convocation-sports/007.jpg",
+        "src": "/images/gallery-albums/convocation-sports/007.jpg",
         "alt": "Convocation Sports photo 7"
       },
       {
@@ -555,47 +555,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Convocation Day",
     "photoCount": 8,
     "category": "Convocation",
-    "coverImage": "/images/insiderun/gallery-full/convocation-day/001.jpg",
+    "coverImage": "/images/gallery-albums/convocation-day/001.jpg",
     "caption": "Graduating cohorts celebrating academic excellence on Convocation Day at Ede.",
     "photos": [
       {
         "id": "convocation-day-1",
-        "src": "/images/insiderun/gallery-full/convocation-day/001.jpg",
+        "src": "/images/gallery-albums/convocation-day/001.jpg",
         "alt": "Convocation Day photo 1"
       },
       {
         "id": "convocation-day-2",
-        "src": "/images/insiderun/gallery-full/convocation-day/002.jpg",
+        "src": "/images/gallery-albums/convocation-day/002.jpg",
         "alt": "Convocation Day photo 2"
       },
       {
         "id": "convocation-day-3",
-        "src": "/images/insiderun/gallery-full/convocation-day/003.jpg",
+        "src": "/images/gallery-albums/convocation-day/003.jpg",
         "alt": "Convocation Day photo 3"
       },
       {
         "id": "convocation-day-4",
-        "src": "/images/insiderun/gallery-full/convocation-day/004.jpg",
+        "src": "/images/gallery-albums/convocation-day/004.jpg",
         "alt": "Convocation Day photo 4"
       },
       {
         "id": "convocation-day-5",
-        "src": "/images/insiderun/gallery-full/convocation-day/005.jpg",
+        "src": "/images/gallery-albums/convocation-day/005.jpg",
         "alt": "Convocation Day photo 5"
       },
       {
         "id": "convocation-day-6",
-        "src": "/images/insiderun/gallery-full/convocation-day/006.jpg",
+        "src": "/images/gallery-albums/convocation-day/006.jpg",
         "alt": "Convocation Day photo 6"
       },
       {
         "id": "convocation-day-7",
-        "src": "/images/insiderun/gallery-full/convocation-day/007.jpg",
+        "src": "/images/gallery-albums/convocation-day/007.jpg",
         "alt": "Convocation Day photo 7"
       },
       {
         "id": "convocation-day-8",
-        "src": "/images/insiderun/gallery-full/convocation-day/008.jpg",
+        "src": "/images/gallery-albums/convocation-day/008.jpg",
         "alt": "Convocation Day photo 8"
       }
     ]
@@ -605,47 +605,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "MGO Highlights",
     "photoCount": 8,
     "category": "Community",
-    "coverImage": "/images/insiderun/gallery-full/mgo/001.jpg",
+    "coverImage": "/images/gallery-albums/mgo/001.jpg",
     "caption": "Memorable campus fellowship and community moments captured at Redeemer's University.",
     "photos": [
       {
         "id": "mgo-1",
-        "src": "/images/insiderun/gallery-full/mgo/001.jpg",
+        "src": "/images/gallery-albums/mgo/001.jpg",
         "alt": "MGO Highlights photo 1"
       },
       {
         "id": "mgo-2",
-        "src": "/images/insiderun/gallery-full/mgo/002.jpg",
+        "src": "/images/gallery-albums/mgo/002.jpg",
         "alt": "MGO Highlights photo 2"
       },
       {
         "id": "mgo-3",
-        "src": "/images/insiderun/gallery-full/mgo/003.jpg",
+        "src": "/images/gallery-albums/mgo/003.jpg",
         "alt": "MGO Highlights photo 3"
       },
       {
         "id": "mgo-4",
-        "src": "/images/insiderun/gallery-full/mgo/004.jpg",
+        "src": "/images/gallery-albums/mgo/004.jpg",
         "alt": "MGO Highlights photo 4"
       },
       {
         "id": "mgo-5",
-        "src": "/images/insiderun/gallery-full/mgo/005.jpg",
+        "src": "/images/gallery-albums/mgo/005.jpg",
         "alt": "MGO Highlights photo 5"
       },
       {
         "id": "mgo-6",
-        "src": "/images/insiderun/gallery-full/mgo/006.jpg",
+        "src": "/images/gallery-albums/mgo/006.jpg",
         "alt": "MGO Highlights photo 6"
       },
       {
         "id": "mgo-7",
-        "src": "/images/insiderun/gallery-full/mgo/007.jpg",
+        "src": "/images/gallery-albums/mgo/007.jpg",
         "alt": "MGO Highlights photo 7"
       },
       {
         "id": "mgo-8",
-        "src": "/images/insiderun/gallery-full/mgo/008.jpg",
+        "src": "/images/gallery-albums/mgo/008.jpg",
         "alt": "MGO Highlights photo 8"
       }
     ]
@@ -1310,47 +1310,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "New Hostel Commissioning",
     "photoCount": 8,
     "category": "Campus & Facilities",
-    "coverImage": "/images/insiderun/gallery-full/new-hostel-commissioning/001.jpg",
+    "coverImage": "/images/gallery-albums/new-hostel-commissioning/001.jpg",
     "caption": "Opening of new modern student residential facilities on campus.",
     "photos": [
       {
         "id": "new-hostel-commissioning-1",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/001.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/001.jpg",
         "alt": "New Hostel Commissioning photo 1"
       },
       {
         "id": "new-hostel-commissioning-2",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/002.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/002.jpg",
         "alt": "New Hostel Commissioning photo 2"
       },
       {
         "id": "new-hostel-commissioning-3",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/003.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/003.jpg",
         "alt": "New Hostel Commissioning photo 3"
       },
       {
         "id": "new-hostel-commissioning-4",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/004.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/004.jpg",
         "alt": "New Hostel Commissioning photo 4"
       },
       {
         "id": "new-hostel-commissioning-5",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/005.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/005.jpg",
         "alt": "New Hostel Commissioning photo 5"
       },
       {
         "id": "new-hostel-commissioning-6",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/006.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/006.jpg",
         "alt": "New Hostel Commissioning photo 6"
       },
       {
         "id": "new-hostel-commissioning-7",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/007.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/007.jpg",
         "alt": "New Hostel Commissioning photo 7"
       },
       {
         "id": "new-hostel-commissioning-8",
-        "src": "/images/insiderun/gallery-full/new-hostel-commissioning/008.jpg",
+        "src": "/images/gallery-albums/new-hostel-commissioning/008.jpg",
         "alt": "New Hostel Commissioning photo 8"
       }
     ]
@@ -1360,47 +1360,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Registrar Sendforth",
     "photoCount": 8,
     "category": "Leadership",
-    "coverImage": "/images/insiderun/gallery-full/registrar-sendforth-2/001.jpg",
+    "coverImage": "/images/gallery-albums/registrar-sendforth-2/001.jpg",
     "caption": "Appreciation ceremony celebrating years of dedicated administrative service.",
     "photos": [
       {
         "id": "registrar-sendforth-2-1",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/001.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/001.jpg",
         "alt": "Registrar Sendforth photo 1"
       },
       {
         "id": "registrar-sendforth-2-2",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/002.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/002.jpg",
         "alt": "Registrar Sendforth photo 2"
       },
       {
         "id": "registrar-sendforth-2-3",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/003.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/003.jpg",
         "alt": "Registrar Sendforth photo 3"
       },
       {
         "id": "registrar-sendforth-2-4",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/004.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/004.jpg",
         "alt": "Registrar Sendforth photo 4"
       },
       {
         "id": "registrar-sendforth-2-5",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/005.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/005.jpg",
         "alt": "Registrar Sendforth photo 5"
       },
       {
         "id": "registrar-sendforth-2-6",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/006.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/006.jpg",
         "alt": "Registrar Sendforth photo 6"
       },
       {
         "id": "registrar-sendforth-2-7",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/007.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/007.jpg",
         "alt": "Registrar Sendforth photo 7"
       },
       {
         "id": "registrar-sendforth-2-8",
-        "src": "/images/insiderun/gallery-full/registrar-sendforth-2/008.jpg",
+        "src": "/images/gallery-albums/registrar-sendforth-2/008.jpg",
         "alt": "Registrar Sendforth photo 8"
       }
     ]
@@ -1665,47 +1665,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Induction of Nursing Students",
     "photoCount": 8,
     "category": "Academic & Workshops",
-    "coverImage": "/images/insiderun/gallery-full/induction-of-nursing-students/001.jpg",
+    "coverImage": "/images/gallery-albums/induction-of-nursing-students/001.jpg",
     "caption": "Nursing inductees celebrating with lecturers and proud families at their induction ceremony.",
     "photos": [
       {
         "id": "induction-of-nursing-students-1",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/001.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/001.jpg",
         "alt": "Induction of Nursing Students photo 1"
       },
       {
         "id": "induction-of-nursing-students-2",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/002.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/002.jpg",
         "alt": "Induction of Nursing Students photo 2"
       },
       {
         "id": "induction-of-nursing-students-3",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/003.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/003.jpg",
         "alt": "Induction of Nursing Students photo 3"
       },
       {
         "id": "induction-of-nursing-students-4",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/004.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/004.jpg",
         "alt": "Induction of Nursing Students photo 4"
       },
       {
         "id": "induction-of-nursing-students-5",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/005.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/005.jpg",
         "alt": "Induction of Nursing Students photo 5"
       },
       {
         "id": "induction-of-nursing-students-6",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/006.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/006.jpg",
         "alt": "Induction of Nursing Students photo 6"
       },
       {
         "id": "induction-of-nursing-students-7",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/007.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/007.jpg",
         "alt": "Induction of Nursing Students photo 7"
       },
       {
         "id": "induction-of-nursing-students-8",
-        "src": "/images/insiderun/gallery-full/induction-of-nursing-students/008.jpg",
+        "src": "/images/gallery-albums/induction-of-nursing-students/008.jpg",
         "alt": "Induction of Nursing Students photo 8"
       }
     ]
@@ -1800,47 +1800,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Tekena Tamuno Library Visits VC",
     "photoCount": 8,
     "category": "Leadership",
-    "coverImage": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/001.jpg",
+    "coverImage": "/images/gallery-albums/tekena-tamuno-library-visits-vc/001.jpg",
     "caption": "The Vice-Chancellor, Deputy Vice-Chancellor, and members of the Library Unit during a courtesy visit.",
     "photos": [
       {
         "id": "tekena-tamuno-library-visits-vc-1",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/001.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/001.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 1"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-2",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/002.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/002.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 2"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-3",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/003.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/003.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 3"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-4",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/004.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/004.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 4"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-5",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/005.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/005.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 5"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-6",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/006.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/006.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 6"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-7",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/007.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/007.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 7"
       },
       {
         "id": "tekena-tamuno-library-visits-vc-8",
-        "src": "/images/insiderun/gallery-full/tekena-tamuno-library-visits-vc/008.jpg",
+        "src": "/images/gallery-albums/tekena-tamuno-library-visits-vc/008.jpg",
         "alt": "Tekena Tamuno Library Visits VC photo 8"
       }
     ]
@@ -2040,47 +2040,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Vice-Chancellor's 60th Birthday",
     "photoCount": 8,
     "category": "Leadership",
-    "coverImage": "/images/insiderun/gallery-full/vcs-60th-birthday/001.jpg",
+    "coverImage": "/images/gallery-albums/vcs-60th-birthday/001.jpg",
     "caption": "Thanksgiving and celebration marking the 60th birthday milestone of the Vice-Chancellor.",
     "photos": [
       {
         "id": "vcs-60th-birthday-1",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/001.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/001.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 1"
       },
       {
         "id": "vcs-60th-birthday-2",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/002.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/002.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 2"
       },
       {
         "id": "vcs-60th-birthday-3",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/003.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/003.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 3"
       },
       {
         "id": "vcs-60th-birthday-4",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/004.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/004.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 4"
       },
       {
         "id": "vcs-60th-birthday-5",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/005.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/005.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 5"
       },
       {
         "id": "vcs-60th-birthday-6",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/006.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/006.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 6"
       },
       {
         "id": "vcs-60th-birthday-7",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/007.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/007.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 7"
       },
       {
         "id": "vcs-60th-birthday-8",
-        "src": "/images/insiderun/gallery-full/vcs-60th-birthday/008.jpg",
+        "src": "/images/gallery-albums/vcs-60th-birthday/008.jpg",
         "alt": "Vice-Chancellor's 60th Birthday photo 8"
       }
     ]
@@ -2090,47 +2090,47 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Registry Workshop: Day 3",
     "photoCount": 8,
     "category": "Academic & Workshops",
-    "coverImage": "/images/insiderun/gallery-full/registry-workshop-day-3/001.jpg",
+    "coverImage": "/images/gallery-albums/registry-workshop-day-3/001.jpg",
     "caption": "Final sessions, certificate presentations, and reflections from Day 3 of the Registry Workshop.",
     "photos": [
       {
         "id": "registry-workshop-day-3-1",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/001.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/001.jpg",
         "alt": "Registry Workshop: Day 3 photo 1"
       },
       {
         "id": "registry-workshop-day-3-2",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/002.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/002.jpg",
         "alt": "Registry Workshop: Day 3 photo 2"
       },
       {
         "id": "registry-workshop-day-3-3",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/003.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/003.jpg",
         "alt": "Registry Workshop: Day 3 photo 3"
       },
       {
         "id": "registry-workshop-day-3-4",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/004.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/004.jpg",
         "alt": "Registry Workshop: Day 3 photo 4"
       },
       {
         "id": "registry-workshop-day-3-5",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/005.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/005.jpg",
         "alt": "Registry Workshop: Day 3 photo 5"
       },
       {
         "id": "registry-workshop-day-3-6",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/006.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/006.jpg",
         "alt": "Registry Workshop: Day 3 photo 6"
       },
       {
         "id": "registry-workshop-day-3-7",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/007.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/007.jpg",
         "alt": "Registry Workshop: Day 3 photo 7"
       },
       {
         "id": "registry-workshop-day-3-8",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-3/008.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-3/008.jpg",
         "alt": "Registry Workshop: Day 3 photo 8"
       }
     ]
@@ -2140,42 +2140,42 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Registry Workshop: Day 2",
     "photoCount": 8,
     "category": "Academic & Workshops",
-    "coverImage": "/images/insiderun/gallery-full/registry-workshop-day-2/001.jpg",
+    "coverImage": "/images/gallery-albums/registry-workshop-day-2/001.jpg",
     "caption": "Administrative excellence workshops and group discussions from Day 2 of the Registry Workshop.",
     "photos": [
       {
         "id": "registry-workshop-day-2-1",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/001.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/001.jpg",
         "alt": "Registry Workshop: Day 2 photo 1"
       },
       {
         "id": "registry-workshop-day-2-2",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/002.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/002.jpg",
         "alt": "Registry Workshop: Day 2 photo 2"
       },
       {
         "id": "registry-workshop-day-2-3",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/003.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/003.jpg",
         "alt": "Registry Workshop: Day 2 photo 3"
       },
       {
         "id": "registry-workshop-day-2-4",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/004.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/004.jpg",
         "alt": "Registry Workshop: Day 2 photo 4"
       },
       {
         "id": "registry-workshop-day-2-5",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/005.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/005.jpg",
         "alt": "Registry Workshop: Day 2 photo 5"
       },
       {
         "id": "registry-workshop-day-2-6",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/006.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/006.jpg",
         "alt": "Registry Workshop: Day 2 photo 6"
       },
       {
         "id": "registry-workshop-day-2-7",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-2/007.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-2/007.jpg",
         "alt": "Registry Workshop: Day 2 photo 7"
       },
       {
@@ -2190,42 +2190,42 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Registry Workshop: Day 1",
     "photoCount": 8,
     "category": "Academic & Workshops",
-    "coverImage": "/images/insiderun/gallery-full/registry-workshop-day-1/001.jpg",
+    "coverImage": "/images/gallery-albums/registry-workshop-day-1/001.jpg",
     "caption": "Opening keynote and capacity-building sessions from Day 1 of the Registry Workshop.",
     "photos": [
       {
         "id": "registry-workshop-day-1-1",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/001.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/001.jpg",
         "alt": "Registry Workshop: Day 1 photo 1"
       },
       {
         "id": "registry-workshop-day-1-2",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/002.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/002.jpg",
         "alt": "Registry Workshop: Day 1 photo 2"
       },
       {
         "id": "registry-workshop-day-1-3",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/003.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/003.jpg",
         "alt": "Registry Workshop: Day 1 photo 3"
       },
       {
         "id": "registry-workshop-day-1-4",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/004.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/004.jpg",
         "alt": "Registry Workshop: Day 1 photo 4"
       },
       {
         "id": "registry-workshop-day-1-5",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/005.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/005.jpg",
         "alt": "Registry Workshop: Day 1 photo 5"
       },
       {
         "id": "registry-workshop-day-1-6",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/006.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/006.jpg",
         "alt": "Registry Workshop: Day 1 photo 6"
       },
       {
         "id": "registry-workshop-day-1-7",
-        "src": "/images/insiderun/gallery-full/registry-workshop-day-1/007.jpg",
+        "src": "/images/gallery-albums/registry-workshop-day-1/007.jpg",
         "alt": "Registry Workshop: Day 1 photo 7"
       },
       {
@@ -2255,17 +2255,17 @@ export const galleryAlbums: GalleryAlbum[] = [
       },
       {
         "id": "others-3",
-        "src": "/images/insiderun/gallery-full/others/003.jpg",
+        "src": "/images/gallery-albums/others/003.jpg",
         "alt": "Campus Highlights & Special Moments photo 3"
       },
       {
         "id": "others-4",
-        "src": "/images/insiderun/gallery-full/others/004.jpg",
+        "src": "/images/gallery-albums/others/004.jpg",
         "alt": "Campus Highlights & Special Moments photo 4"
       },
       {
         "id": "others-5",
-        "src": "/images/insiderun/gallery-full/others/005.jpg",
+        "src": "/images/gallery-albums/others/005.jpg",
         "alt": "Campus Highlights & Special Moments photo 5"
       },
       {
@@ -2305,32 +2305,32 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Special Workshop for Academic Staff",
     "photoCount": 5,
     "category": "Academic & Workshops",
-    "coverImage": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/001.jpg",
+    "coverImage": "/images/gallery-albums/special-workshop-for-academic-staff/001.jpg",
     "caption": "Dedicated capacity-building and curriculum enhancement workshop for academic staff.",
     "photos": [
       {
         "id": "special-workshop-for-academic-staff-1",
-        "src": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/001.jpg",
+        "src": "/images/gallery-albums/special-workshop-for-academic-staff/001.jpg",
         "alt": "Special Workshop for Academic Staff photo 1"
       },
       {
         "id": "special-workshop-for-academic-staff-2",
-        "src": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/002.jpg",
+        "src": "/images/gallery-albums/special-workshop-for-academic-staff/002.jpg",
         "alt": "Special Workshop for Academic Staff photo 2"
       },
       {
         "id": "special-workshop-for-academic-staff-3",
-        "src": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/003.jpg",
+        "src": "/images/gallery-albums/special-workshop-for-academic-staff/003.jpg",
         "alt": "Special Workshop for Academic Staff photo 3"
       },
       {
         "id": "special-workshop-for-academic-staff-4",
-        "src": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/004.jpg",
+        "src": "/images/gallery-albums/special-workshop-for-academic-staff/004.jpg",
         "alt": "Special Workshop for Academic Staff photo 4"
       },
       {
         "id": "special-workshop-for-academic-staff-5",
-        "src": "/images/insiderun/gallery-full/special-workshop-for-academic-staff/005.jpg",
+        "src": "/images/gallery-albums/special-workshop-for-academic-staff/005.jpg",
         "alt": "Special Workshop for Academic Staff photo 5"
       }
     ]
@@ -2355,12 +2355,12 @@ export const galleryAlbums: GalleryAlbum[] = [
       },
       {
         "id": "sod-turning-of-lecture-theatre-3",
-        "src": "/images/insiderun/gallery-full/sod-turning-of-lecture-theatre/003.jpg",
+        "src": "/images/gallery-albums/sod-turning-of-lecture-theatre/003.jpg",
         "alt": "Sod Turning of Lecture Theatre photo 3"
       },
       {
         "id": "sod-turning-of-lecture-theatre-4",
-        "src": "/images/insiderun/gallery-full/sod-turning-of-lecture-theatre/004.jpg",
+        "src": "/images/gallery-albums/sod-turning-of-lecture-theatre/004.jpg",
         "alt": "Sod Turning of Lecture Theatre photo 4"
       }
     ]
@@ -2370,22 +2370,22 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "Service of Songs for Adedeji Adeyemi",
     "photoCount": 8,
     "category": "Community",
-    "coverImage": "/images/insiderun/gallery-full/service-of-songs-for-adedeji-adeyemi/001.jpg",
+    "coverImage": "/images/gallery-albums/service-of-songs-for-adedeji-adeyemi/001.jpg",
     "caption": "Tribute and Service of Songs celebrating the life and legacy of Adedeji Adeyemi.",
     "photos": [
       {
         "id": "service-of-songs-for-adedeji-adeyemi-1",
-        "src": "/images/insiderun/gallery-full/service-of-songs-for-adedeji-adeyemi/001.jpg",
+        "src": "/images/gallery-albums/service-of-songs-for-adedeji-adeyemi/001.jpg",
         "alt": "Service of Songs for Adedeji Adeyemi photo 1"
       },
       {
         "id": "service-of-songs-for-adedeji-adeyemi-2",
-        "src": "/images/insiderun/gallery-full/service-of-songs-for-adedeji-adeyemi/002.jpg",
+        "src": "/images/gallery-albums/service-of-songs-for-adedeji-adeyemi/002.jpg",
         "alt": "Service of Songs for Adedeji Adeyemi photo 2"
       },
       {
         "id": "service-of-songs-for-adedeji-adeyemi-3",
-        "src": "/images/insiderun/gallery-full/service-of-songs-for-adedeji-adeyemi/003.jpg",
+        "src": "/images/gallery-albums/service-of-songs-for-adedeji-adeyemi/003.jpg",
         "alt": "Service of Songs for Adedeji Adeyemi photo 3"
       },
       {
@@ -2420,22 +2420,22 @@ export const galleryAlbums: GalleryAlbum[] = [
     "title": "SEAP Empowerment Program 2022",
     "photoCount": 8,
     "category": "Community",
-    "coverImage": "/images/insiderun/gallery-full/seap-empowerment-program-2022/001.jpg",
+    "coverImage": "/images/gallery-albums/seap-empowerment-program-2022/001.jpg",
     "caption": "Community empowerment and youth support programme hosted in partnership with SEAP in 2022.",
     "photos": [
       {
         "id": "seap-empowerment-program-2022-1",
-        "src": "/images/insiderun/gallery-full/seap-empowerment-program-2022/001.jpg",
+        "src": "/images/gallery-albums/seap-empowerment-program-2022/001.jpg",
         "alt": "SEAP Empowerment Program 2022 photo 1"
       },
       {
         "id": "seap-empowerment-program-2022-2",
-        "src": "/images/insiderun/gallery-full/seap-empowerment-program-2022/002.jpg",
+        "src": "/images/gallery-albums/seap-empowerment-program-2022/002.jpg",
         "alt": "SEAP Empowerment Program 2022 photo 2"
       },
       {
         "id": "seap-empowerment-program-2022-3",
-        "src": "/images/insiderun/gallery-full/seap-empowerment-program-2022/003.jpg",
+        "src": "/images/gallery-albums/seap-empowerment-program-2022/003.jpg",
         "alt": "SEAP Empowerment Program 2022 photo 3"
       },
       {
@@ -2460,7 +2460,7 @@ export const galleryAlbums: GalleryAlbum[] = [
       },
       {
         "id": "seap-empowerment-program-2022-8",
-        "src": "/images/insiderun/gallery-full/seap-empowerment-program-2022/008.jpg",
+        "src": "/images/gallery-albums/seap-empowerment-program-2022/008.jpg",
         "alt": "SEAP Empowerment Program 2022 photo 8"
       }
     ]
